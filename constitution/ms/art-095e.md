@@ -1,0 +1,9 @@
+# Perkara 95E. Negeri Sabah dan Sarawak terkeluar daripada rancangan negara bagi penggunaan tanah, kerajaan tempatan, pembangunan, dsb.
+95e. (1) Berhubung dengan Negeri Sabah atau Sarawak, Perkara 91, 92, 94 dan 95a hendaklah berkuat kuasa tertakluk kepada Fasal-Fasal yang berikut.
+(2) Tertakluk kepada Fasal (5), Kerajaan Negeri tidaklah dikehendaki di bawah Perkara 91 dan di bawah Perkara 95a supaya mengikuti dasar yang dibentuk oleh Majlis Tanah Negara atau oleh Majlis Negara bagi Kerajaan Tempatan, mengikut mana-mana yang berkenaan, tetapi wakil Negeri tidaklah berhak mengundi atas soal di hadapan Majlis itu.
+(3) Di bawah Perkara 92 tiada kawasan di dalam Negeri itu boleh diisytiharkan sebagai suatu kawasan pembangunan bagi maksud apa-apa rancangan pembangunan tanpa persetujuan Yang di-Pertua Negeri.
+(4) Di bawah Fasal (1) Perkara 94 (yang di bawahnya Persekutuan boleh menjalankan penyelidikan, memberikan nasihat dan bantuan teknikal, dsb., berkenaan dengan perkara-perkara dalam Senarai Negeri) pegawai-pegawai pertanian dan pegawai-pegawai perhutanan Negeri Sabah atau Sarawak hendaklah menimbangkan, tetapi tidaklah dikehendaki menerima, nasihat profesional yang diberikan kepada Kerajaan Negeri itu.
+(5) Fasal (2) hendaklah terhenti terpakai bagi sesuatu Negeri—
+(a) berkenaan dengan Perkara 91, jika Parlimen memperuntukkan sedemikian dengan persetujuan Yang di-Pertua Negeri; dan
+(b) berkenaan dengan perkara 95a, jika Parlimen memperuntukkan sedemikian dengan persetujuan Dewan Undangan,
+tetapi bagi setiap wakil Negeri Sabah atau Sarawak yang menjadi berhak, menurut kuasa Fasal ini, untuk mengundi atas soal di hadapan Majlis Tanah Negara atau Majlis Negara bagi Kerajaan Tempatan, maka seorang wakil hendaklah ditambahkan kepada bilangan maksimum wakil Kerajaan Persekutuan dalam Majlis itu.

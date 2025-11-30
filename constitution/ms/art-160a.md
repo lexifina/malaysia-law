@@ -1,0 +1,2 @@
+# Perkara 160A. Cetakan semula Perlembagaan
+160a. Pihak berkuasa yang dilantik di bawah undang-undang persekutuan bagi maksud menyemak undang-undang boleh, dengan persetujuan Yang di-Pertuan Agong, membenarkan pencetakan salinan Perlembagaan ini, termasuk segala pindaan yang berkuat kuasa pada tarikh kebenaran itu; dan mana-mana salinan Perlembagaan ini yang dicetak sedemikian hendaklah disifatkan bagi segala maksud sebagai salinan yang benar dan betul bagi Perlembagaan Persekutuan.

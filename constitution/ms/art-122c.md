@@ -1,0 +1,2 @@
+# Perkara 122C. Pertukaran hakim dari suatu Mahkamah Tinggi ke suatu Mahkamah Tinggi lain
+122c. Perkara 122b tidaklah terpakai bagi pertukaran seseorang hakim dari suatu Mahkamah Tinggi ke suatu Mahkamah Tinggi yang lain, melainkan jika pertukaran itu adalah sebagai Hakim Besar atau pertukaran Hakim Besar; dan pertukaran yang sedemikian boleh dibuat oleh Yang di-Pertuan Agong, atas syor Ketua Hakim Negara Mahkamah Persekutuan, selepas berunding dengan Hakim-Hakim Besar bagi kedua-dua Mahkamah Tinggi itu.

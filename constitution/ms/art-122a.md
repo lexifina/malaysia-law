@@ -1,0 +1,3 @@
+# Perkara 122A. Keanggotaan Mahkamah Rayuan
+122a. (1) Mahkamah Rayuan hendaklah terdiri daripada seorang pengerusi (yang digelar “Presiden Mahkamah Rayuan”) dan, sehingga diperuntukkan selainnya melalui perintah oleh Yang di-Pertuan Agong, sepuluh orang hakim lain.
+(2) Seseorang hakim Mahkamah Tinggi boleh bersidang sebagai hakim Mahkamah Rayuan jika Presiden Mahkamah Rayuan berpendapat bahawa kepentingan keadilan menghendaki yang sedemikian, dan hakim itu hendaklah dinamakan bagi maksud itu (mengikut kehendak keadaan) oleh Presiden Mahkamah Rayuan selepas berunding dengan Hakim Besar Mahkamah Tinggi itu.

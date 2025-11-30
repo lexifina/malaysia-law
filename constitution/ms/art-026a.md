@@ -1,0 +1,2 @@
+# Perkara 26A. Pelucutan kewarganegaraan anak orang yang hilang kewarganegaraannya
+26a. Jika seseorang telah melepaskan kewarganegaraannya atau telah dilucutkan kewarganegaraannya di bawah Fasal (1) Perkara 24 atau perenggan (a) Fasal (1) Perkara 26, maka Kerajaan Persekutuan boleh melalui perintah melucutkan kewarganegaraan mana-mana anak orang itu yang di bawah umur dua puluh satu tahun yang telah didaftarkan sebagai warganegara menurut Perlembagaan ini dan telah didaftarkan sedemikian sebagai anak orang itu atau anak isteri atau anak suami orang itu.

@@ -1,0 +1,10 @@
+# Jadual Keenam
+[Perkara 43(6), 43b(4), 57(1a)(a), 59(1), 124, 142(6)]
+Bentuk Sumpah dan Ikrar
+1. Sumpah Jawatan dan Taat Setia
+“Saya, .........................................................., setelah dipilih (atau dilantik) memegang jawatan ............................................................... dengan sesungguhnya bersumpah (atau berikrar) bahawa saya akan dengan jujur menunaikan kewajipan-kewajipan jawatan itu dengan segala daya upaya saya, bahawa saya akan menumpahkan taat setia yang sebenar kepada Malaysia, dan akan memelihara, melindungi dan mempertahankan Perlembagaannya.”
+(CATATAN—Seseorang hakim Mahkamah Persekutuan, selain Ketua Hakim Negara, seseorang hakim Mahkamah Rayuan atau seseorang hakim Mahkamah Tinggi atau seseorang pesuruhjaya kehakiman hendaklah menggunakan perkataan “kewajipan-kewajipan kehakiman saya dalam jawatan itu” sebagai ganti perkataan “kewajipan-kewajipan jawatan itu”.)
+2. Sumpah sebagai Ahli Parlimen dan Sumpah Taat Setia
+“Saya, ........................................................................................, setelah dipilih (atau dilantik) sebagai seorang ahli Dewan Rakyat (atau Dewan Negara) dengan sesungguhnya bersumpah (atau berikrar) bahawa saya akan dengan jujur menunaikan kewajipan-kewajipan saya sebagai yang demikian dengan segala daya upaya saya, bahawa saya akan menumpahkan taat setia yang sebenar kepada Malaysia, dan akan memelihara, melindungi dan mempertahankan Perlembagaannya.”
+3. Sumpah Simpan Rahsia
+“Saya, ..............................................................................., dengan sesungguhnya bersumpah (atau berikrar) bahawa saya tidak akan memberitahu atau menzahirkan kepada mana-mana orang sama ada secara langsung atau secara tidak langsung apa-apa perkara yang dibawa untuk pertimbangan saya atau yang akan saya ketahui sebagai seorang.................................................................... kecuali sebagaimana yang mungkin dikehendaki untuk menunaikan dengan sewajarnya kewajipan-kewajipan saya sebagai yang demikian atau sebagaimana yang mungkin dibenarkan dengan khas oleh Yang di-Pertuan Agong.”

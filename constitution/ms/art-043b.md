@@ -1,0 +1,6 @@
+# Perkara 43B. Setiausaha-Setiausaha Parlimen
+43b. (1) Perdana Menteri boleh melantik Setiausaha-Setiausaha Parlimen daripada kalangan ahli mana-mana satu Majlis Parlimen; tetapi jika sesuatu pelantikan dibuat semasa Parlimen terbubar, seseorang yang menjadi ahli Dewan Rakyat yang lepas boleh dilantik tetapi tidaklah boleh memegang jawatan selepas permulaan penggal Parlimen yang berikutnya melainkan jika dia ialah ahli sama ada bagi Dewan Rakyat atau Dewan Negara.
+(2) Setiausaha-Setiausaha Parlimen hendaklah membantu Menteri-Menteri dan Timbalan-Timbalan Menteri pada menunaikan tugas-tugas dan fungsi-fungsi mereka, dan bagi maksud sedemikian hendaklah mempunyai segala kuasa Menteri dan Timbalan Menteri.
+(3) Seseorang Setiausaha Parlimen boleh pada bila-bila masa meletakkan jawatannya, dan pelantikannya sebagai yang demikian boleh ditamatkan pada bila-bila masa oleh Perdana Menteri.
+(4) Sebelum seseorang Setiausaha Parlimen menjalankan fungsi jawatannya dia hendaklah mengangkat dan menandatangani di hadapan Perdana Menteri sumpah simpan rahsia yang dinyatakan dalam Jadual Keenam.
+(5) Parlimen hendaklah melalui undang-undang membuat peruntukan bagi saraan Setiausaha-Setiausaha Parlimen.

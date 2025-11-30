@@ -1,0 +1,3 @@
+# Perkara 26B. Peruntukan am tentang kehilangan kewarganegaraan
+26b. (1) Pelepasan atau pelucutan kewarganegaraan tidaklah melepaskan seseorang daripada liabiliti berkenaan dengan apa-apa jua yang dilakukan atau tidak dilakukan sebelum dia terhenti menjadi warganegara.
+(2) Tiada seorang pun boleh dilucutkan kewarganegaraan di bawah Perkara 25, 26 atau 26a melainkan jika Kerajaan Persekutuan berpuas hati bahawa tidak berfaedah bagi kebaikan awam untuk dia terus menjadi warganegara; dan tiada seorang pun boleh dilucutkan kewarganegaraan di bawah Perkara 25, perenggan (b) Fasal (1) Perkara 26, atau Perkara 26a jika Kerajaan Persekutuan berpuas hati bahawa akibat daripada pelucutan itu dia tidak akan menjadi warganegara mana-mana negara.

@@ -1,0 +1,2 @@
+# Bahagian II
+KEBEBASAN ASASI
