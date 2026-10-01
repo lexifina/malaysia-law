@@ -1,6 +1,6 @@
 # Federal Constitution
 
-FC · 5 versions, from 2020-10-15 (latest in force: 2025-11-30) · <https://lom.agc.gov.my/federal-constitution.php>
+FC · 6 versions, from 2020-10-15 (latest in force: 2026-10-01) · <https://lom.agc.gov.my/federal-constitution.php>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -72,8 +72,8 @@ FC · 5 versions, from 2020-10-15 (latest in force: 2025-11-30) · <https://lom.
 | Art. 53 | [art-053.md](art-053.md) | 0 |  |
 | Art. 54 | [art-054.md](art-054.md) | 0 |  |
 | Art. 55 | [art-055.md](art-055.md) | 0 |  |
-| Art. 56 | [art-056.md](art-056.md) | 0 |  |
-| Art. 57 | [art-057.md](art-057.md) | 0 |  |
+| Art. 56 | [art-056.md](art-056.md) | 1 | 2026-10-01 |
+| Art. 57 | [art-057.md](art-057.md) | 1 | 2026-10-01 |
 | Art. 58 | [art-058.md](art-058.md) | 0 |  |
 | Art. 59 | [art-059.md](art-059.md) | 0 |  |
 | Art. 60 | [art-060.md](art-060.md) | 0 |  |
@@ -81,7 +81,7 @@ FC · 5 versions, from 2020-10-15 (latest in force: 2025-11-30) · <https://lom.
 | Art. 62 | [art-062.md](art-062.md) | 0 |  |
 | Art. 63 | [art-063.md](art-063.md) | 0 |  |
 | Art. 64 | [art-064.md](art-064.md) | 0 |  |
-| Art. 65 | [art-065.md](art-065.md) | 0 |  |
+| Art. 65 | [art-065.md](art-065.md) | 1 | 2026-10-01 |
 | Art. 66 | [art-066.md](art-066.md) | 0 |  |
 | Art. 67 | [art-067.md](art-067.md) | 0 |  |
 | Art. 68 | [art-068.md](art-068.md) | 0 |  |
@@ -282,3 +282,5 @@ FC · 5 versions, from 2020-10-15 (latest in force: 2025-11-30) · <https://lom.
 | Eleventh Schedule | [sch-11.md](sch-11.md) | 0 |  |
 | Twelfth Schedule | [sch-12.md](sch-12.md) | 0 |  |
 | Thirteenth Schedule | [sch-13.md](sch-13.md) | 0 |  |
+
+Art. 56, 57 and 65 as amended by the Constitution (Amendment) (No. 2) Act 2025 [Act A1767], in force 2026-10-01: official text from the Laws of Malaysia portal (<https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2969198_BI/Act%20A1767-%20CONSTITUTION%20(AMENDMENT)%20(NO.2)%20ACT%202025.pdf>, sha256 3105615a3343d9fb23ad6ae5091a246dc9e0dbdfdb60bb9aa6931479592c430f).
