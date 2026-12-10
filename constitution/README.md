@@ -284,3 +284,5 @@ FC · 6 versions, from 2020-10-15 (latest in force: 2026-10-01) · <https://lom.
 | Thirteenth Schedule | [sch-13.md](sch-13.md) | 0 |  |
 
 Art. 56, 57 and 65 as amended by the Constitution (Amendment) (No. 2) Act 2025 [Act A1767], in force 2026-10-01: official text from the Laws of Malaysia portal (<https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/2969198_BI/Act%20A1767-%20CONSTITUTION%20(AMENDMENT)%20(NO.2)%20ACT%202025.pdf>, sha256 3105615a3343d9fb23ad6ae5091a246dc9e0dbdfdb60bb9aa6931479592c430f).
+
+Notes: notes.json holds the amendment and source notes printed on the NOTES pages of the Laws of Malaysia reprint, one entry per provision heading.
